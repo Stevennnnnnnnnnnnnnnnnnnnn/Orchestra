@@ -1,0 +1,9 @@
+Orchestra
+Copyright 2026 Orchestra contributors
+
+This project is licensed under the Apache License, Version 2.0.
+
+The source distribution contains independently developed Python orchestration code.
+Python, optional Z3, and the separately installed Ollama runtime are external
+components governed by their respective licenses. No model weights or third-party
+runtime binaries are distributed with Orchestra.

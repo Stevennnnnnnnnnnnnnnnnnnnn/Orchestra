@@ -1,0 +1,23 @@
+{
+  "seed": 1729,
+  "scope": "Measured synthetic comparator demonstration on Windows source and WSL installed package",
+  "baseline_operations": 15,
+  "candidate_operations": 12,
+  "unique_programs": 140,
+  "binary_cases": 64,
+  "binary_errors": 0,
+  "held_out_cases": 720,
+  "held_out_errors": 0,
+  "rejected_counterexample": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+  ],
+  "checkpoint_recovery": true,
+  "rollback_restored": true,
+  "hosted_calls": 0,
+  "spending_usd": 0
+}

@@ -1,0 +1,16 @@
+{
+  "seconds": 120,
+  "model_calls": 12,
+  "input_chars": 32000,
+  "output_tokens": 2048,
+  "context": 4096,
+  "cpu_workers": 2,
+  "ram_reserve": 4294967296,
+  "vram_reserve": 2147483648,
+  "disk_reserve": 536870912,
+  "residency_seconds": 60,
+  "allow_cpu_offload": false,
+  "population": 16,
+  "generations": 16,
+  "recursion": 2
+}
